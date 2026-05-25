@@ -44,6 +44,8 @@ npm install recharts lucide-react
 ## Features
 
 - Zero-touch public dataset loading
+- CSV upload for custom numeric datasets
+- Reset control to restore the default Spotify dataset
 - Null cleaning and numeric audio feature selection
 - StandardScaler preprocessing
 - k-Means clustering with sidebar cluster control
@@ -53,3 +55,4 @@ npm install recharts lucide-react
 - Side-by-side 2D PCA and 2D t-SNE scatter plots
 - Cluster profile radar chart
 - Searchable model-scored data explorer
+- React dashboard sections for overview, upload studio, model tuning, anomalies, and data preview
